@@ -23,7 +23,7 @@ Once processing is finished, you can compress the files you want to transfer loc
 - `tar -czvf results_t2_AAAAMMJJ.tar.gz log qc results process_data.sh`
 
 then to copy locally use command:
-- `scp -r userID@graham.computecanada.ca:/home/userID/scratch/results_csa_t2/results_t2_AAAAMMJJ.tar.gz /home/Github/results_t2_AAAAMMJJ`
+- `scp -r userID@graham.computecanada.ca:/home/userID/scratch/results_csa_t2/results_t2_AAAAMMJJ.tar.gz /home/user/Github/results_t2_AAAAMMJJ`
 
 ## Initialize a virtual environment
 
