@@ -19,7 +19,7 @@ Once you have installed all requirements for csa-atrophy with command `pip insta
 
 ## Initialize a virtual environment
 
-Create the virtual environment target directory
+Create a target directory for the virtual environment
 - `virtualenv --no-download ~/venv`
 
 then activate the virtual environment with command
